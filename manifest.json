@@ -1,0 +1,10 @@
+{
+  "name": "Survey & Landscape Master Suite v20.0",
+  "short_name": "Survey+Land v20",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#15803d",
+  "lang": "ar",
+  "dir": "rtl"
+}
